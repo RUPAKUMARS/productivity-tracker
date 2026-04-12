@@ -77,4 +77,8 @@ The user interface is designed with a modern and minimalistic approach, featurin
 In addition to tracking and blocking features, the product can be extended with advanced capabilities such as goal setting, notifications, and AI-based productivity suggestions. For example, users can set daily time limits for specific websites or receive alerts when they exceed their usage thresholds. These enhancements transform the tool from a simple tracker into a comprehensive productivity management system.
 
 Overall, the Productivity Tracker Chrome Extension is an innovative solution for anyone looking to take control of their digital habits. By combining real-time tracking, intelligent blocking, and data-driven insights, it empowers users to make informed decisions about how they spend their time online. Its scalable architecture and modern design make it suitable for both personal use and professional environments, making it a valuable addition to any productivity toolkit.
+
+
 #OUTPUT
+
+<img width="1412" height="549" alt="Image" src="https://github.com/user-attachments/assets/fa45fc5c-e459-4576-a89e-8ea94887519c" />
